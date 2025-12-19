@@ -63,6 +63,10 @@ You can run this from Power Bi Desktop installing the External tool (download fr
     - Click a node: View DAX and references in the sidebar.
     - Search: Type in the search box to highlight or isolate.
     - Export: Click the download icon to save as PNG.
+	
+5- **Enjoy exploring:**
+
+![LaDataWeb DAX Measures Lineager example](daxlineageexample.png)
 
 ---
 
